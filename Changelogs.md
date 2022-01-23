@@ -1,3 +1,14 @@
+### v2.5.0
+- **IMPORTANT** - Added `notFound` method instead of `error` method. From now on, `error` method will be used to handle exceptions and be able to return a pretty response you desire to client.
+- Added `XGET` request method instead of `AJAX`. `AJAX` request method will be deprecated in next releases.
+- Added `__invoke` method support for Controllers
+    - From now on, you can use the Controller which only contain `__invoke` method. You can define a route with such a that controller:
+      ```php
+      $router->get('/foo', 'FooController');
+      ```
+      For details, please check the Wiki page.
+- And some refactoring...
+
 ### v2.4.1
 - Fixed issue related with regex for running path.
 
