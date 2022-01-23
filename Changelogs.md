@@ -1,3 +1,17 @@
+### v2.4.1
+- Fixed issue related with regex for running path.
+
+### v2.4.0
+- Updated error function to handle Not Found errors better. Now, you can use Request and Response instances in Closure parameters:
+```php 
+$router->error(function(Request $request, Response $response) {
+    $response->setStatusCode(Response::HTTP_NOT_FOUND);
+    $response->setContent('Oops! Page not found!');
+    return $response;
+});
+```
+- Fixed issue related with server path.
+
 ### v2.1.0
 Some improvements:
 
